@@ -1,16 +1,96 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Agrim Yadav</h1>
 
-<!--
-**AgrimYadav04/AgrimYadav04** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">
+  ☁️ Cloud & DevOps Engineer | ⚙️ Automation Enthusiast | 🚀 Building & Learning
+</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=2496ED&center=true&vCenter=true&width=650&lines=Cloud+%26+DevOps+Engineer;AWS+%7C+Docker+%7C+Kubernetes;CI%2FCD+%7C+Linux+%7C+Git;Automate.+Deploy.+Scale." alt="Typing SVG" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 👨‍💻 About Me
+
+- ☁️ Focused on **Cloud Computing & DevOps**
+- 🚀 Learning and building with **AWS, Docker & Kubernetes**
+- ⚙️ Interested in **CI/CD, Automation and Cloud Infrastructure**
+- 🐧 Exploring **Linux & Infrastructure Tools**
+- 🤖 Interested in combining **AI with DevOps workflows**
+- 📈 Continuously improving my development and deployment skills
+
+---
+
+## 🛠️ Tech Stack
+
+### ☁️ Cloud & DevOps
+
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,linux,git,github,githubactions" />
+</p>
+
+### 💻 Programming & Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,python,c,html,css" />
+</p>
+
+### 🔧 Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=vscode,idea" />
+</p>
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=AgrimYadav04&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AgrimYadav04&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+## 🔥 GitHub Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=AgrimYadav04&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+## 📈 Contribution Graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AgrimYadav04&theme=tokyo-night&hide_border=true" />
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+### 🤖 GitHub AI Agent
+An AI-powered GitHub automation project designed to interact with repositories and assist with development workflows.
+
+> 🚧 Currently under development
+
+### ☁️ Cloud & DevOps Projects
+Building hands-on projects involving AWS, cloud infrastructure, deployment and automation.
+
+> More projects coming soon...
+
+---
+
+## 🎯 Currently Exploring
+
+```yaml
+focus:
+  - Cloud Computing
+  - DevOps Engineering
+  - AWS
+  - Docker
+  - Kubernetes
+  - CI/CD
+  - Infrastructure Automation
+  - AI for DevOps
