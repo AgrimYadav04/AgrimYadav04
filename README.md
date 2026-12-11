@@ -60,20 +60,18 @@
 
 ---
 
-## 📈 Contribution Graph
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AgrimYadav04&theme=tokyo-night&hide_border=true" />
-</p>
-### 🐍 Contribution Snake
+
+## 🐍 Contribution Snake
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AgrimYadav04/AgrimYadav04/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AgrimYadav04/AgrimYadav04/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution snake" src="https://raw.githubusercontent.com/AgrimYadav04/AgrimYadav04/output/github-contribution-grid-snake.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AgrimYadav04/AgrimYadav04/gh-pages/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AgrimYadav04/AgrimYadav04/gh-pages/github-contribution-grid-snake.svg">
+    <img alt="Agrim Yadav contribution snake" src="https://raw.githubusercontent.com/AgrimYadav04/AgrimYadav04/gh-pages/github-contribution-grid-snake.svg">
   </picture>
 </p>
+
 ---
 
 ## 🚀 Featured Projects
