@@ -1,95 +1,107 @@
 <h1 align="center">Hi 👋, I'm Agrim Yadav</h1>
 
-<h3 align="center">
-  ☁️ Cloud & DevOps Engineer | ⚙️ Automation Enthusiast | 🚀 Building & Learning
-</h3>
+<h3 align="center">☁️ Cloud Computing Student | Aspiring Cloud Engineer</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=2496ED&center=true&vCenter=true&width=650&lines=Cloud+%26+DevOps+Engineer;AWS+%7C+Docker+%7C+Kubernetes;CI%2FCD+%7C+Linux+%7C+Git;Automate.+Deploy.+Scale." alt="Typing SVG" />
+  Building practical skills in cloud infrastructure, AWS, Linux and scalable cloud solutions.
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
-- ☁️ Focused on **Cloud Computing & DevOps**
-- 🚀 Learning and building with **AWS, Docker & Kubernetes**
-- ⚙️ Interested in **CI/CD, Automation and Cloud Infrastructure**
-- 🐧 Exploring **Linux & Infrastructure Tools**
-- 🤖 Interested in combining **AI with DevOps workflows**
-- 📈 Continuously improving my development and deployment skills
+- 🎓 B.Tech Computer Science student specializing in **Cloud Computing**
+- ☁️ Currently building hands-on experience with **Amazon Web Services (AWS)**
+- 🐧 Learning and working with **Linux**
+- 🌐 Interested in **Cloud Infrastructure, Networking, Security and Serverless Computing**
+- 💻 Programming with **Java and C**
+- 🎯 Currently seeking **Cloud Computing / AWS Internship opportunities**
+- 🚀 Goal: Build a career as a **Cloud Engineer**
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Technical Skills
 
-### ☁️ Cloud & DevOps
-
+### ☁️ Cloud
 <p>
-  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,linux,git,github,githubactions" />
+  <img src="https://skillicons.dev/icons?i=aws" />
 </p>
 
-### 💻 Programming & Development
+**Amazon Web Services (AWS)**  
+Compute • Storage • Networking • IAM • Monitoring
 
+### 💻 Programming
 <p>
-  <img src="https://skillicons.dev/icons?i=java,python,c,html,css" />
+  <img src="https://skillicons.dev/icons?i=java,c" />
 </p>
 
-### 🔧 Tools
-
+### 🐧 Operating Systems
 <p>
-  <img src="https://skillicons.dev/icons?i=vscode,idea" />
+  <img src="https://skillicons.dev/icons?i=linux,windows" />
+</p>
+
+### 🗄️ Database
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql" />
+</p>
+
+### 🔧 Tools & Version Control
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github" />
 </p>
 
 ---
 
+## ☁️ Cloud Projects
 
+### 🌐 Highly Available Web Application on AWS
+- Scalable web application architecture using **EC2, Load Balancing and Auto Scaling**
+- Secure infrastructure using **VPC, Security Groups and IAM**
+- Infrastructure monitoring using **Amazon CloudWatch**
 
-## 🔥 GitHub Streak
+### ⚡ Serverless Web Application on AWS
+- Serverless architecture using **AWS Lambda, API Gateway and DynamoDB**
+- Static frontend hosting using **Amazon S3 and CloudFront**
+
+### 🔐 Secure Cloud Storage & Backup System
+- Secure cloud storage using **Amazon S3**
+- Versioning, encryption and lifecycle policies
+- IAM-based access control and automated archival
+
+---
+
+## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=AgrimYadav04&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-stats.vercel.app/api?username=AgrimYadav04&show_icons=true&hide_border=true" />
 </p>
-
----
-
-
-
-## 🐍 Contribution Snake
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AgrimYadav04/AgrimYadav04/gh-pages/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AgrimYadav04/AgrimYadav04/gh-pages/github-contribution-grid-snake.svg">
-    <img alt="Agrim Yadav contribution snake" src="https://raw.githubusercontent.com/AgrimYadav04/AgrimYadav04/gh-pages/github-contribution-grid-snake.svg">
-  </picture>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AgrimYadav04&hide_border=true" />
 </p>
 
 ---
 
-## 🚀 Featured Projects
+## 🐍 Contribution Activity
 
-### 🤖 GitHub AI Agent
-An AI-powered GitHub automation project designed to interact with repositories and assist with development workflows.
-
-> 🚧 Currently under development
-
-### ☁️ Cloud & DevOps Projects
-Building hands-on projects involving AWS, cloud infrastructure, deployment and automation.
-
-> More projects coming soon...
+<p align="center">
+  <img src="https://raw.githubusercontent.com/AgrimYadav04/AgrimYadav04/output/github-contribution-grid-snake.svg" />
+</p>
 
 ---
 
-## 🎯 Currently Exploring
+## 🤝 Connect With Me
 
-```yaml
-focus:
-  - Cloud Computing
-  - DevOps Engineering
-  - AWS
-  - Docker
-  - Kubernetes
-  - CI/CD
-  - Infrastructure Automation
-  - AI for DevOps
+<p align="left">
+<a href="YOUR_LINKEDIN_URL">
+  <img src="https://skillicons.dev/icons?i=linkedin" />
+</a>
+</p>
+
+📧 **Email:** agrimyadav04@gmail.com
+
+---
+
+<p align="center">
+  ☁️ <b>Learn • Build • Scale</b> 🚀
+</p>
